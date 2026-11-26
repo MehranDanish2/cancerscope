@@ -1,0 +1,50 @@
+{
+  "precision": "fp32",
+  "settings": {
+    "thr": 0.7621066467493651,
+    "seg_thr": 0.5666666666666667,
+    "device": "cuda",
+    "n_tiles": 775,
+    "seconds": 406.62056493759155
+  },
+  "classification": {
+    "n_images": 775,
+    "n_cancer": 478,
+    "n_normal": 297,
+    "cutoff": 0.7621066467493651,
+    "accuracy": 0.9458064516129032,
+    "precision": 0.9718614718614719,
+    "recall_sensitivity": 0.9393305439330544,
+    "specificity": 0.9562289562289562,
+    "f1_score": 0.9553191489361701,
+    "auc_roc": 0.9859262076835298,
+    "auc_pr": 0.9923514710385121,
+    "balanced_accuracy": 0.9477797500810052,
+    "npv": 0.9073482428115016,
+    "mcc": 0.8873469516542625,
+    "ece": 0.015479154432399427,
+    "brier": 0.040723472868450586,
+    "confusion": {
+      "tp": 449,
+      "fn": 29,
+      "fp": 13,
+      "tn": 284
+    }
+  },
+  "segmentation_pixel": {
+    "n_images": 775,
+    "dice_pooled": 0.6185353043824147,
+    "iou_pooled": 0.4477387705560566,
+    "dice_mean_cancer_images": 0.5847200333342241,
+    "pixel_recall": 0.9041641134577938,
+    "pixel_precision": 0.4700460177041268
+  },
+  "segmentation_grid": {
+    "n_images": 775,
+    "dice_pooled": 0.8605618537091637,
+    "iou_pooled": 0.7552510476449276,
+    "dice_mean_cancer_images": 0.8023633966884065,
+    "grid_recall": 0.8774754323605842,
+    "grid_precision": 0.844287972409829
+  }
+}

@@ -1,0 +1,98 @@
+<ENTRY>
+{
+ "thisFile": "X:/fpga\\hls\\cs_gemm_comp\\cs_gemm_comp.hlsrun_csim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "11/26/26 00:40:59",
+ "timestampMillis": "1795635659867",
+ "buildStep": {
+  "cmdId": "ffeaad25-1cb4-4a3f-af01-f566e93f2687",
+  "name": "vitis-run",
+  "logFile": "X:/fpga\\hls\\logs\\hls_run_csim.log",
+  "commandLine": "vitis-run --mode hls --tcl X:/fpga/hls/run_hls_2025.tcl",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "X:\\fpga\\hls"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/26/26 00:40:59",
+ "timestampMillis": "1795635659871",
+ "status": {
+  "cmdId": "ffeaad25-1cb4-4a3f-af01-f566e93f2687",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "11/26/26 00:40:59",
+ "timestampMillis": "1795635659872",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_C_SIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "cs_gemm",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "X:/fpga\\hls\\cs_gemm.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "11/26/26 00:40:59",
+ "timestampMillis": "1795635659874",
+ "buildStep": {
+  "cmdId": "88187215-779c-4112-bb00-180fbd8dad26",
+  "name": "csim_design",
+  "logFile": "X:/fpga\\hls\\cs_gemm_comp\\hls\\hls.log",
+  "commandLine": "csim_design",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "X:\\fpga\\hls"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/26/26 00:40:59",
+ "timestampMillis": "1795635659876",
+ "status": {
+  "cmdId": "88187215-779c-4112-bb00-180fbd8dad26",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>

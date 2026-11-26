@@ -1,0 +1,27 @@
+Parameter,FP32,INT8 W8A8,Ideal
+Model size,~2525 MB,~638 MB,Lower
+Images analysed,775,775,
+Predicted cancer,462,473,
+Predicted normal,313,302,
+Same answer as FP32,-,762,Higher
+Missed cancers (FN),29,23,Lower
+False alarms (FP),13,18,Lower
+Accuracy,94.58%,94.71%,Higher
+Precision,97.19%,96.19%,Higher
+Recall (Sensitivity),93.93%,95.19%,Higher
+Specificity,95.62%,93.94%,Higher
+F1-score,95.53%,95.69%,Higher
+AUC-ROC,0.9859,0.9865,Higher
+AUC-PR,0.9924,0.9925,Higher
+Balanced accuracy,94.78%,94.56%,Higher
+NPV,90.73%,92.38%,Higher
+MCC,0.8873,0.8885,Higher
+ECE,0.0155,0.0203,Lower
+Brier score,0.0407,0.0400,Lower
+Dice (16x16 grid),0.8606,0.8579,Higher
+IoU (16x16 grid),0.7553,0.7512,Higher
+Dice per image (grid),0.8024,0.7977,Higher
+Seg. sensitivity (grid),87.75%,87.00%,Higher
+Seg. precision (grid),84.43%,84.61%,Higher
+Dice (pixel),0.6185,0.6193,Higher
+IoU (pixel),0.4477,0.4485,Higher

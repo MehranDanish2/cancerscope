@@ -1,0 +1,20 @@
+<AutoPilot:solution xmlns:AutoPilot="com.autoesl.autopilot.solution">
+    <name>
+        <value string="hls"/>
+    </name>
+    <project>
+        <value string="cs_gemm_comp"/>
+    </project>
+    <flowTarget value="vivado"/>
+    <writeConfigIni value="1"/>
+    <isComponent value="1"/>
+    <targetInfo>
+        <TargetInfo value="xc7z020:-clg400:-2"/>
+    </targetInfo>
+    <libraryList>
+        <library value="xilinx/zynq/zynq" name="DefaultPlatform"/>
+    </libraryList>
+    <clockList>
+        <clock name="default" period="10" default="false"/>
+    </clockList>
+</AutoPilot:solution>

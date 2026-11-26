@@ -1,0 +1,6 @@
+INFO: [SIM 2] *************** CSIM start ***************
+   Compiling ../../../../tb_cs_gemm.cpp in debug mode
+   Compiling ../../../../cs_gemm.cpp in debug mode
+   Generating csim.exe
+ERR: [SIM 100] CSim failed with errors.
+INFO: [SIM 3] *************** CSIM finish ***************

@@ -1,0 +1,20 @@
+Parameter,Value,Meaning,Ideal direction
+Accuracy,94.58%,Percentage of correct predictions,Higher
+Precision,97.19%,How many predicted cancer cases are actually cancerous,Higher
+Recall (Sensitivity),93.93%,How many actual cancer cases are detected,Higher
+Specificity,95.62%,How many normal cases are correctly identified,Higher
+F1-score,95.53%,Harmonic mean of precision and recall,Higher
+AUC-ROC,0.9859,Ability to distinguish between classes,Higher
+AUC-PR,0.9924,"Precision-recall performance, especially with imbalanced data",Higher
+Balanced accuracy,94.78%,Mean of sensitivity and specificity,Higher
+NPV,90.73%,How many predicted normal cases are actually normal,Higher
+MCC,0.8873,"Correlation of prediction and truth (-1..1), robust to imbalance",Higher
+ECE,0.0155,Calibration error: gap between probability and real frequency,Lower
+Brier score,0.0407,Mean squared error of the probabilities,Lower
+Dice (16x16 grid),0.8606,"Overlap of predicted and true cancer region, as trained (0..1)",Higher
+IoU (16x16 grid),0.7553,Intersection over union of the regions (0..1),Higher
+Dice per image (grid),0.8024,Average Dice over images that contain cancer,Higher
+Seg. sensitivity (grid),87.75%,Share of true cancer area that was marked,Higher
+Seg. precision (grid),84.43%,Share of marked area that is truly cancer,Higher
+Dice (pixel),0.6185,Pixel overlap with the nuclei-level true mask (coarser model -> lower),Higher
+IoU (pixel),0.4477,Pixel intersection over union,Higher

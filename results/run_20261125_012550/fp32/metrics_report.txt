@@ -1,0 +1,28 @@
+
+==============================================================================================================
+CancerScope FP32 - evaluation report (weights ~2525 MB)
+==============================================================================================================
+Images: 775 (478 cancer, 297 normal) | cutoff 0.7621 | TP 449  FN 29 (missed cancers)  FP 13 (false alarms)  TN 284
+Parameter                    Value  Ideal   Meaning
+--------------------------------------------------------------------------------------------------------------
+Accuracy                    94.58%  Higher  Percentage of correct predictions
+Precision                   97.19%  Higher  How many predicted cancer cases are actually cancerous
+Recall (Sensitivity)        93.93%  Higher  How many actual cancer cases are detected
+Specificity                 95.62%  Higher  How many normal cases are correctly identified
+F1-score                    95.53%  Higher  Harmonic mean of precision and recall
+AUC-ROC                     0.9859  Higher  Ability to distinguish between classes
+AUC-PR                      0.9924  Higher  Precision-recall performance, especially with imbalanced data
+Balanced accuracy           94.78%  Higher  Mean of sensitivity and specificity
+NPV                         90.73%  Higher  How many predicted normal cases are actually normal
+MCC                         0.8873  Higher  Correlation of prediction and truth (-1..1), robust to imbalance
+ECE                         0.0155  Lower   Calibration error: gap between probability and real frequency
+Brier score                 0.0407  Lower   Mean squared error of the probabilities
+Dice (16x16 grid)           0.8606  Higher  Overlap of predicted and true cancer region, as trained (0..1)
+IoU (16x16 grid)            0.7553  Higher  Intersection over union of the regions (0..1)
+Dice per image (grid)       0.8024  Higher  Average Dice over images that contain cancer
+Seg. sensitivity (grid)     87.75%  Higher  Share of true cancer area that was marked
+Seg. precision (grid)       84.43%  Higher  Share of marked area that is truly cancer
+Dice (pixel)                0.6185  Higher  Pixel overlap with the nuclei-level true mask (coarser model -> lower)
+IoU (pixel)                 0.4477  Higher  Pixel intersection over union
+--------------------------------------------------------------------------------------------------------------
+Device cuda, 775 tiles in 406.6 s (0.52 s/tile, not FPGA speed)

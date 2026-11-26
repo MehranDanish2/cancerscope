@@ -1,0 +1,9347 @@
+{
+ "model": "Virchow2 (timm VisionTransformer)",
+ "virchow2_config": "virchow2_config.json",
+ "blocks": 32,
+ "dim": 1280,
+ "tokens": "[CLS, 4 register, 256 patch] = 261 for a 224x224 input",
+ "taps_blocks": [
+  7,
+  15,
+  23
+ ],
+ "int8_layers": [
+  {
+   "name": "blocks.0.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.13334278762340546
+  },
+  {
+   "name": "blocks.0.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.04019402712583542
+  },
+  {
+   "name": "blocks.0.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.11617647856473923
+  },
+  {
+   "name": "blocks.0.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.10227945446968079
+  },
+  {
+   "name": "blocks.1.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.058617591857910156
+  },
+  {
+   "name": "blocks.1.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.030565721914172173
+  },
+  {
+   "name": "blocks.1.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.10795518755912781
+  },
+  {
+   "name": "blocks.1.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.05399879440665245
+  },
+  {
+   "name": "blocks.2.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.05819474533200264
+  },
+  {
+   "name": "blocks.2.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.013709159567952156
+  },
+  {
+   "name": "blocks.2.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.09737993776798248
+  },
+  {
+   "name": "blocks.2.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.029805505648255348
+  },
+  {
+   "name": "blocks.3.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.06577522307634354
+  },
+  {
+   "name": "blocks.3.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.009557818993926048
+  },
+  {
+   "name": "blocks.3.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.08795430511236191
+  },
+  {
+   "name": "blocks.3.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.019606152549386024
+  },
+  {
+   "name": "blocks.4.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.057973992079496384
+  },
+  {
+   "name": "blocks.4.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.007108116056770086
+  },
+  {
+   "name": "blocks.4.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.07727470248937607
+  },
+  {
+   "name": "blocks.4.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.01462868694216013
+  },
+  {
+   "name": "blocks.5.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.06587177515029907
+  },
+  {
+   "name": "blocks.5.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.013593863695859909
+  },
+  {
+   "name": "blocks.5.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.06806913018226624
+  },
+  {
+   "name": "blocks.5.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.012868179008364677
+  },
+  {
+   "name": "blocks.6.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.05952059105038643
+  },
+  {
+   "name": "blocks.6.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.010898617096245289
+  },
+  {
+   "name": "blocks.6.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.061626140028238297
+  },
+  {
+   "name": "blocks.6.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.011491695418953896
+  },
+  {
+   "name": "blocks.7.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.07297573983669281
+  },
+  {
+   "name": "blocks.7.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.01556384563446045
+  },
+  {
+   "name": "blocks.7.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.05635886639356613
+  },
+  {
+   "name": "blocks.7.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.011177398264408112
+  },
+  {
+   "name": "blocks.8.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.07165897637605667
+  },
+  {
+   "name": "blocks.8.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.01266578957438469
+  },
+  {
+   "name": "blocks.8.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.053662195801734924
+  },
+  {
+   "name": "blocks.8.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.011213595047593117
+  },
+  {
+   "name": "blocks.9.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.07630401104688644
+  },
+  {
+   "name": "blocks.9.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.011899581179022789
+  },
+  {
+   "name": "blocks.9.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.051370665431022644
+  },
+  {
+   "name": "blocks.9.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.011606307700276375
+  },
+  {
+   "name": "blocks.10.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.08536500483751297
+  },
+  {
+   "name": "blocks.10.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.01624140702188015
+  },
+  {
+   "name": "blocks.10.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.05084751918911934
+  },
+  {
+   "name": "blocks.10.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.011944783851504326
+  },
+  {
+   "name": "blocks.11.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.0908726155757904
+  },
+  {
+   "name": "blocks.11.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.022114349529147148
+  },
+  {
+   "name": "blocks.11.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.04700542986392975
+  },
+  {
+   "name": "blocks.11.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.011572611518204212
+  },
+  {
+   "name": "blocks.12.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.09672383219003677
+  },
+  {
+   "name": "blocks.12.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.015651650726795197
+  },
+  {
+   "name": "blocks.12.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.04729929193854332
+  },
+  {
+   "name": "blocks.12.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.012860218994319439
+  },
+  {
+   "name": "blocks.13.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.09451596438884735
+  },
+  {
+   "name": "blocks.13.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.017679905518889427
+  },
+  {
+   "name": "blocks.13.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.04830506071448326
+  },
+  {
+   "name": "blocks.13.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.014836863614618778
+  },
+  {
+   "name": "blocks.14.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.09611250460147858
+  },
+  {
+   "name": "blocks.14.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.018161527812480927
+  },
+  {
+   "name": "blocks.14.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.04811171814799309
+  },
+  {
+   "name": "blocks.14.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.0229911208152771
+  },
+  {
+   "name": "blocks.15.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.09150830656290054
+  },
+  {
+   "name": "blocks.15.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.014049043878912926
+  },
+  {
+   "name": "blocks.15.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.051815539598464966
+  },
+  {
+   "name": "blocks.15.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.024325091391801834
+  },
+  {
+   "name": "blocks.16.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.2068175971508026
+  },
+  {
+   "name": "blocks.16.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.01356722041964531
+  },
+  {
+   "name": "blocks.16.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.0546519011259079
+  },
+  {
+   "name": "blocks.16.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.023482713848352432
+  },
+  {
+   "name": "blocks.17.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.5071844458580017
+  },
+  {
+   "name": "blocks.17.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.011751683428883553
+  },
+  {
+   "name": "blocks.17.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.05526958033442497
+  },
+  {
+   "name": "blocks.17.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.029734404757618904
+  },
+  {
+   "name": "blocks.18.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.4765007197856903
+  },
+  {
+   "name": "blocks.18.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.011679301038384438
+  },
+  {
+   "name": "blocks.18.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.05748441070318222
+  },
+  {
+   "name": "blocks.18.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.024701524525880814
+  },
+  {
+   "name": "blocks.19.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.7133514881134033
+  },
+  {
+   "name": "blocks.19.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.012120459228754044
+  },
+  {
+   "name": "blocks.19.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.05720962584018707
+  },
+  {
+   "name": "blocks.19.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.02800801210105419
+  },
+  {
+   "name": "blocks.20.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 1.0141737461090088
+  },
+  {
+   "name": "blocks.20.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.01101120188832283
+  },
+  {
+   "name": "blocks.20.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.06007023900747299
+  },
+  {
+   "name": "blocks.20.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.03291892632842064
+  },
+  {
+   "name": "blocks.21.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.983613908290863
+  },
+  {
+   "name": "blocks.21.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.010286706499755383
+  },
+  {
+   "name": "blocks.21.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.06134466081857681
+  },
+  {
+   "name": "blocks.21.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.03910728916525841
+  },
+  {
+   "name": "blocks.22.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 1.2459832429885864
+  },
+  {
+   "name": "blocks.22.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.010351169854402542
+  },
+  {
+   "name": "blocks.22.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.05865589901804924
+  },
+  {
+   "name": "blocks.22.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.046924397349357605
+  },
+  {
+   "name": "blocks.23.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 1.0859992504119873
+  },
+  {
+   "name": "blocks.23.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.010831297375261784
+  },
+  {
+   "name": "blocks.23.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.06029689684510231
+  },
+  {
+   "name": "blocks.23.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.07439219951629639
+  },
+  {
+   "name": "blocks.24.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 1.215049386024475
+  },
+  {
+   "name": "blocks.24.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.010708175599575043
+  },
+  {
+   "name": "blocks.24.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.06086951121687889
+  },
+  {
+   "name": "blocks.24.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.07136452198028564
+  },
+  {
+   "name": "blocks.25.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.9144318103790283
+  },
+  {
+   "name": "blocks.25.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.013864217326045036
+  },
+  {
+   "name": "blocks.25.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.06293070316314697
+  },
+  {
+   "name": "blocks.25.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.09020569920539856
+  },
+  {
+   "name": "blocks.26.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.983784556388855
+  },
+  {
+   "name": "blocks.26.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.01669853739440441
+  },
+  {
+   "name": "blocks.26.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.0668606236577034
+  },
+  {
+   "name": "blocks.26.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.16460813581943512
+  },
+  {
+   "name": "blocks.27.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.9729971289634705
+  },
+  {
+   "name": "blocks.27.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.020392103120684624
+  },
+  {
+   "name": "blocks.27.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.10846729576587677
+  },
+  {
+   "name": "blocks.27.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.23750406503677368
+  },
+  {
+   "name": "blocks.28.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 1.0349420309066772
+  },
+  {
+   "name": "blocks.28.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.032745976001024246
+  },
+  {
+   "name": "blocks.28.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.1537204533815384
+  },
+  {
+   "name": "blocks.28.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.4940117299556732
+  },
+  {
+   "name": "blocks.29.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 1.7480751276016235
+  },
+  {
+   "name": "blocks.29.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.0256431233137846
+  },
+  {
+   "name": "blocks.29.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.26096129417419434
+  },
+  {
+   "name": "blocks.29.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.6228139996528625
+  },
+  {
+   "name": "blocks.30.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 1.7666171789169312
+  },
+  {
+   "name": "blocks.30.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.017736438661813736
+  },
+  {
+   "name": "blocks.30.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.38474541902542114
+  },
+  {
+   "name": "blocks.30.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.26766496896743774
+  },
+  {
+   "name": "blocks.31.attn.qkv",
+   "in": 1280,
+   "out": 3840,
+   "act_scale": 0.367745578289032
+  },
+  {
+   "name": "blocks.31.attn.proj",
+   "in": 1280,
+   "out": 1280,
+   "act_scale": 0.012286695651710033
+  },
+  {
+   "name": "blocks.31.mlp.fc1",
+   "in": 1280,
+   "out": 6832,
+   "act_scale": 0.5403806567192078
+  },
+  {
+   "name": "blocks.31.mlp.fc2",
+   "in": 3416,
+   "out": 1280,
+   "act_scale": 0.058238767087459564
+  }
+ ],
+ "quantisation": {
+  "weights": "symmetric INT8 [-127,127], one FP32 scale per output channel",
+  "activations": "symmetric INT8 [-127,127], one FP32 scale per layer (static, calibrated on fold 1)",
+  "formula": "y = (sum_k xq[k]*wq[o,k]) * act_scale * weight_scale[o] + bias[o]   (= (acc_int32 + bias_int32[o]) * act_scale * weight_scale[o], up to bias rounding)"
+ },
+ "preprocessing": {
+  "input": "256x256 RGB uint8 tile, /255",
+  "resize": "bicubic antialias -> 224x224",
+  "mean": [
+   0.485,
+   0.456,
+   0.406
+  ],
+  "std": [
+   0.229,
+   0.224,
+   0.225
+  ]
+ },
+ "decision": {
+  "temperature": 1.041444528661301,
+  "cls_threshold": 0.6340615198566598,
+  "seg_thresholds": [
+   0.6,
+   0.55,
+   0.55
+  ]
+ },
+ "byte_order": "little-endian",
+ "row_major": true,
+ "alignment_bytes": 64,
+ "files": {
+  "weights_int8.bin": 629473280,
+  "bias_int32.bin": 1693696,
+  "params_fp32.bin": 8766464
+ },
+ "tensors": [
+  {
+   "name": "blocks.0.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 0,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.0.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 4915200,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.0.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 6553600,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.0.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 15298560,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.1.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 19671040,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.1.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 24586240,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.1.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 26224640,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.1.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 34969600,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.2.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 39342080,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.2.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 44257280,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.2.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 45895680,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.2.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 54640640,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.3.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 59013120,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.3.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 63928320,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.3.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 65566720,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.3.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 74311680,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.4.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 78684160,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.4.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 83599360,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.4.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 85237760,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.4.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 93982720,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.5.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 98355200,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.5.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 103270400,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.5.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 104908800,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.5.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 113653760,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.6.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 118026240,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.6.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 122941440,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.6.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 124579840,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.6.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 133324800,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.7.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 137697280,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.7.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 142612480,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.7.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 144250880,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.7.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 152995840,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.8.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 157368320,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.8.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 162283520,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.8.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 163921920,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.8.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 172666880,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.9.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 177039360,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.9.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 181954560,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.9.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 183592960,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.9.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 192337920,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.10.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 196710400,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.10.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 201625600,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.10.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 203264000,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.10.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 212008960,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.11.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 216381440,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.11.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 221296640,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.11.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 222935040,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.11.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 231680000,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.12.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 236052480,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.12.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 240967680,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.12.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 242606080,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.12.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 251351040,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.13.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 255723520,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.13.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 260638720,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.13.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 262277120,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.13.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 271022080,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.14.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 275394560,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.14.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 280309760,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.14.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 281948160,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.14.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 290693120,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.15.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 295065600,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.15.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 299980800,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.15.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 301619200,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.15.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 310364160,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.16.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 314736640,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.16.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 319651840,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.16.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 321290240,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.16.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 330035200,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.17.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 334407680,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.17.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 339322880,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.17.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 340961280,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.17.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 349706240,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.18.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 354078720,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.18.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 358993920,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.18.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 360632320,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.18.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 369377280,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.19.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 373749760,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.19.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 378664960,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.19.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 380303360,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.19.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 389048320,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.20.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 393420800,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.20.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 398336000,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.20.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 399974400,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.20.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 408719360,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.21.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 413091840,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.21.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 418007040,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.21.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 419645440,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.21.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 428390400,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.22.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 432762880,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.22.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 437678080,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.22.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 439316480,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.22.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 448061440,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.23.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 452433920,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.23.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 457349120,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.23.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 458987520,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.23.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 467732480,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.24.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 472104960,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.24.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 477020160,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.24.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 478658560,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.24.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 487403520,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.25.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 491776000,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.25.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 496691200,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.25.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 498329600,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.25.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 507074560,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.26.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 511447040,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.26.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 516362240,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.26.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 518000640,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.26.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 526745600,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.27.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 531118080,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.27.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 536033280,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.27.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 537671680,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.27.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 546416640,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.28.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 550789120,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.28.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 555704320,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.28.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 557342720,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.28.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 566087680,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.29.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 570460160,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.29.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 575375360,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.29.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 577013760,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.29.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 585758720,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.30.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 590131200,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.30.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 595046400,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.30.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 596684800,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.30.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 605429760,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.31.attn.qkv.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 609802240,
+   "nbytes": 4915200,
+   "dtype": "int8",
+   "shape": [
+    3840,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.31.attn.proj.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 614717440,
+   "nbytes": 1638400,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.31.mlp.fc1.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 616355840,
+   "nbytes": 8744960,
+   "dtype": "int8",
+   "shape": [
+    6832,
+    1280
+   ]
+  },
+  {
+   "name": "blocks.31.mlp.fc2.weight_int8",
+   "file": "weights_int8.bin",
+   "offset": 625100800,
+   "nbytes": 4372480,
+   "dtype": "int8",
+   "shape": [
+    1280,
+    3416
+   ]
+  },
+  {
+   "name": "blocks.0.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 0,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.0.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 15360,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.0.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 20480,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.0.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 47808,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.1.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 52928,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.1.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 68288,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.1.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 73408,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.1.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 100736,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.2.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 105856,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.2.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 121216,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.2.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 126336,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.2.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 153664,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.3.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 158784,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.3.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 174144,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.3.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 179264,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.3.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 206592,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.4.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 211712,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.4.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 227072,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.4.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 232192,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.4.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 259520,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.5.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 264640,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.5.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 280000,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.5.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 285120,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.5.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 312448,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.6.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 317568,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.6.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 332928,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.6.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 338048,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.6.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 365376,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.7.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 370496,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.7.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 385856,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.7.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 390976,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.7.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 418304,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.8.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 423424,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.8.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 438784,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.8.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 443904,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.8.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 471232,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.9.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 476352,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.9.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 491712,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.9.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 496832,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.9.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 524160,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.10.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 529280,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.10.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 544640,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.10.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 549760,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.10.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 577088,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.11.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 582208,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.11.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 597568,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.11.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 602688,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.11.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 630016,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.12.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 635136,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.12.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 650496,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.12.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 655616,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.12.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 682944,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.13.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 688064,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.13.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 703424,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.13.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 708544,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.13.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 735872,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.14.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 740992,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.14.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 756352,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.14.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 761472,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.14.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 788800,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.15.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 793920,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.15.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 809280,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.15.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 814400,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.15.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 841728,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.16.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 846848,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.16.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 862208,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.16.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 867328,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.16.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 894656,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.17.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 899776,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.17.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 915136,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.17.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 920256,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.17.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 947584,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.18.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 952704,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.18.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 968064,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.18.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 973184,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.18.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1000512,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.19.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1005632,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.19.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1020992,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.19.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1026112,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.19.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1053440,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.20.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1058560,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.20.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1073920,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.20.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1079040,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.20.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1106368,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.21.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1111488,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.21.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1126848,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.21.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1131968,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.21.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1159296,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.22.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1164416,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.22.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1179776,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.22.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1184896,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.22.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1212224,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.23.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1217344,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.23.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1232704,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.23.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1237824,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.23.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1265152,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.24.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1270272,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.24.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1285632,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.24.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1290752,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.24.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1318080,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.25.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1323200,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.25.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1338560,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.25.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1343680,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.25.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1371008,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.26.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1376128,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.26.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1391488,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.26.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1396608,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.26.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1423936,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.27.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1429056,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.27.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1444416,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.27.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1449536,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.27.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1476864,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.28.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1481984,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.28.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1497344,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.28.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1502464,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.28.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1529792,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.29.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1534912,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.29.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1550272,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.29.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1555392,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.29.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1582720,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.30.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1587840,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.30.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1603200,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.30.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1608320,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.30.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1635648,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.31.attn.qkv.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1640768,
+   "nbytes": 15360,
+   "dtype": "int32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.31.attn.proj.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1656128,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.31.mlp.fc1.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1661248,
+   "nbytes": 27328,
+   "dtype": "int32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.31.mlp.fc2.bias_int32",
+   "file": "bias_int32.bin",
+   "offset": 1688576,
+   "nbytes": 5120,
+   "dtype": "int32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.0.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 0,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.0.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 15360,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.0.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 30720,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.0.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 30784,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.0.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 35904,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.0.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 41024,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.0.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 41088,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.0.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 68416,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.0.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 95744,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.0.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 95808,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.0.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 100928,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.0.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 106048,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.1.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 106112,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.1.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 121472,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.1.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 136832,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.1.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 136896,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.1.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 142016,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.1.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 147136,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.1.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 147200,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.1.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 174528,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.1.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 201856,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.1.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 201920,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.1.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 207040,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.1.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 212160,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.2.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 212224,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.2.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 227584,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.2.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 242944,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.2.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 243008,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.2.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 248128,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.2.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 253248,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.2.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 253312,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.2.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 280640,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.2.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 307968,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.2.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 308032,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.2.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 313152,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.2.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 318272,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.3.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 318336,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.3.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 333696,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.3.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 349056,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.3.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 349120,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.3.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 354240,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.3.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 359360,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.3.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 359424,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.3.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 386752,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.3.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 414080,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.3.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 414144,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.3.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 419264,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.3.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 424384,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.4.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 424448,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.4.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 439808,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.4.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 455168,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.4.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 455232,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.4.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 460352,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.4.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 465472,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.4.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 465536,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.4.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 492864,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.4.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 520192,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.4.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 520256,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.4.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 525376,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.4.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 530496,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.5.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 530560,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.5.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 545920,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.5.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 561280,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.5.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 561344,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.5.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 566464,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.5.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 571584,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.5.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 571648,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.5.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 598976,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.5.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 626304,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.5.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 626368,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.5.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 631488,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.5.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 636608,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.6.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 636672,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.6.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 652032,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.6.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 667392,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.6.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 667456,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.6.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 672576,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.6.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 677696,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.6.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 677760,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.6.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 705088,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.6.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 732416,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.6.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 732480,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.6.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 737600,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.6.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 742720,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.7.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 742784,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.7.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 758144,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.7.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 773504,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.7.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 773568,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.7.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 778688,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.7.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 783808,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.7.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 783872,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.7.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 811200,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.7.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 838528,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.7.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 838592,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.7.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 843712,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.7.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 848832,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.8.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 848896,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.8.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 864256,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.8.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 879616,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.8.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 879680,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.8.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 884800,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.8.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 889920,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.8.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 889984,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.8.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 917312,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.8.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 944640,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.8.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 944704,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.8.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 949824,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.8.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 954944,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.9.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 955008,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.9.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 970368,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.9.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 985728,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.9.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 985792,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.9.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 990912,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.9.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 996032,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.9.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 996096,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.9.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 1023424,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.9.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1050752,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.9.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1050816,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.9.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 1055936,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.9.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1061056,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.10.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1061120,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.10.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 1076480,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.10.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1091840,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.10.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1091904,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.10.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 1097024,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.10.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1102144,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.10.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1102208,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.10.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 1129536,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.10.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1156864,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.10.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1156928,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.10.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 1162048,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.10.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1167168,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.11.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1167232,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.11.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 1182592,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.11.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1197952,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.11.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1198016,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.11.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 1203136,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.11.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1208256,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.11.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1208320,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.11.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 1235648,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.11.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1262976,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.11.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1263040,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.11.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 1268160,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.11.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1273280,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.12.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1273344,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.12.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 1288704,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.12.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1304064,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.12.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1304128,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.12.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 1309248,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.12.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1314368,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.12.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1314432,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.12.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 1341760,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.12.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1369088,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.12.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1369152,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.12.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 1374272,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.12.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1379392,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.13.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1379456,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.13.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 1394816,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.13.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1410176,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.13.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1410240,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.13.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 1415360,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.13.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1420480,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.13.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1420544,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.13.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 1447872,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.13.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1475200,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.13.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1475264,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.13.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 1480384,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.13.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1485504,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.14.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1485568,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.14.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 1500928,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.14.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1516288,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.14.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1516352,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.14.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 1521472,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.14.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1526592,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.14.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1526656,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.14.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 1553984,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.14.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1581312,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.14.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1581376,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.14.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 1586496,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.14.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1591616,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.15.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1591680,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.15.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 1607040,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.15.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1622400,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.15.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1622464,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.15.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 1627584,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.15.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1632704,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.15.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1632768,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.15.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 1660096,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.15.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1687424,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.15.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1687488,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.15.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 1692608,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.15.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1697728,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.16.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1697792,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.16.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 1713152,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.16.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1728512,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.16.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1728576,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.16.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 1733696,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.16.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1738816,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.16.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1738880,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.16.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 1766208,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.16.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1793536,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.16.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1793600,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.16.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 1798720,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.16.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1803840,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.17.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1803904,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.17.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 1819264,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.17.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1834624,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.17.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1834688,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.17.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 1839808,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.17.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1844928,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.17.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1844992,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.17.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 1872320,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.17.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1899648,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.17.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1899712,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.17.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 1904832,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.17.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1909952,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.18.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1910016,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.18.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 1925376,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.18.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1940736,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.18.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1940800,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.18.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 1945920,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.18.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 1951040,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.18.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 1951104,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.18.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 1978432,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.18.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2005760,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.18.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2005824,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.18.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 2010944,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.18.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2016064,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.19.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2016128,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.19.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 2031488,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.19.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2046848,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.19.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2046912,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.19.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 2052032,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.19.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2057152,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.19.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2057216,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.19.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 2084544,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.19.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2111872,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.19.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2111936,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.19.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 2117056,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.19.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2122176,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.20.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2122240,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.20.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 2137600,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.20.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2152960,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.20.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2153024,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.20.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 2158144,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.20.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2163264,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.20.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2163328,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.20.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 2190656,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.20.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2217984,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.20.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2218048,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.20.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 2223168,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.20.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2228288,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.21.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2228352,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.21.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 2243712,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.21.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2259072,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.21.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2259136,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.21.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 2264256,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.21.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2269376,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.21.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2269440,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.21.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 2296768,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.21.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2324096,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.21.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2324160,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.21.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 2329280,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.21.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2334400,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.22.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2334464,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.22.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 2349824,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.22.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2365184,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.22.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2365248,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.22.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 2370368,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.22.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2375488,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.22.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2375552,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.22.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 2402880,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.22.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2430208,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.22.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2430272,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.22.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 2435392,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.22.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2440512,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.23.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2440576,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.23.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 2455936,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.23.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2471296,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.23.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2471360,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.23.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 2476480,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.23.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2481600,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.23.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2481664,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.23.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 2508992,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.23.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2536320,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.23.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2536384,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.23.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 2541504,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.23.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2546624,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.24.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2546688,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.24.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 2562048,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.24.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2577408,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.24.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2577472,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.24.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 2582592,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.24.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2587712,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.24.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2587776,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.24.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 2615104,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.24.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2642432,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.24.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2642496,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.24.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 2647616,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.24.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2652736,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.25.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2652800,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.25.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 2668160,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.25.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2683520,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.25.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2683584,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.25.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 2688704,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.25.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2693824,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.25.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2693888,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.25.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 2721216,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.25.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2748544,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.25.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2748608,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.25.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 2753728,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.25.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2758848,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.26.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2758912,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.26.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 2774272,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.26.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2789632,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.26.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2789696,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.26.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 2794816,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.26.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2799936,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.26.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2800000,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.26.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 2827328,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.26.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2854656,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.26.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2854720,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.26.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 2859840,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.26.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2864960,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.27.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2865024,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.27.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 2880384,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.27.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2895744,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.27.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2895808,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.27.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 2900928,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.27.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2906048,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.27.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2906112,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.27.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 2933440,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.27.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2960768,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.27.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2960832,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.27.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 2965952,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.27.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 2971072,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.28.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 2971136,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.28.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 2986496,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.28.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 3001856,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.28.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 3001920,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.28.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 3007040,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.28.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 3012160,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.28.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 3012224,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.28.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 3039552,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.28.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 3066880,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.28.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 3066944,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.28.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 3072064,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.28.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 3077184,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.29.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 3077248,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.29.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 3092608,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.29.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 3107968,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.29.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 3108032,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.29.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 3113152,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.29.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 3118272,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.29.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 3118336,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.29.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 3145664,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.29.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 3172992,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.29.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 3173056,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.29.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 3178176,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.29.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 3183296,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.30.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 3183360,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.30.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 3198720,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.30.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 3214080,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.30.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 3214144,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.30.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 3219264,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.30.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 3224384,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.30.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 3224448,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.30.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 3251776,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.30.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 3279104,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.30.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 3279168,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.30.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 3284288,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.30.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 3289408,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.31.attn.qkv.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 3289472,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.31.attn.qkv.bias",
+   "file": "params_fp32.bin",
+   "offset": 3304832,
+   "nbytes": 15360,
+   "dtype": "float32",
+   "shape": [
+    3840
+   ]
+  },
+  {
+   "name": "blocks.31.attn.qkv.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 3320192,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.31.attn.proj.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 3320256,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.31.attn.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 3325376,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.31.attn.proj.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 3330496,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.31.mlp.fc1.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 3330560,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.31.mlp.fc1.bias",
+   "file": "params_fp32.bin",
+   "offset": 3357888,
+   "nbytes": 27328,
+   "dtype": "float32",
+   "shape": [
+    6832
+   ]
+  },
+  {
+   "name": "blocks.31.mlp.fc1.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 3385216,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "blocks.31.mlp.fc2.weight_scale",
+   "file": "params_fp32.bin",
+   "offset": 3385280,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.31.mlp.fc2.bias",
+   "file": "params_fp32.bin",
+   "offset": 3390400,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.31.mlp.fc2.act_scale",
+   "file": "params_fp32.bin",
+   "offset": 3395520,
+   "nbytes": 4,
+   "dtype": "float32",
+   "shape": [
+    1
+   ]
+  },
+  {
+   "name": "cls_token",
+   "file": "params_fp32.bin",
+   "offset": 3395584,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1,
+    1,
+    1280
+   ]
+  },
+  {
+   "name": "reg_token",
+   "file": "params_fp32.bin",
+   "offset": 3400704,
+   "nbytes": 20480,
+   "dtype": "float32",
+   "shape": [
+    1,
+    4,
+    1280
+   ]
+  },
+  {
+   "name": "pos_embed",
+   "file": "params_fp32.bin",
+   "offset": 3421184,
+   "nbytes": 1336320,
+   "dtype": "float32",
+   "shape": [
+    1,
+    261,
+    1280
+   ]
+  },
+  {
+   "name": "patch_embed.proj.weight",
+   "file": "params_fp32.bin",
+   "offset": 4757504,
+   "nbytes": 3010560,
+   "dtype": "float32",
+   "shape": [
+    1280,
+    3,
+    14,
+    14
+   ]
+  },
+  {
+   "name": "patch_embed.proj.bias",
+   "file": "params_fp32.bin",
+   "offset": 7768064,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.0.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 7773184,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.0.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 7778304,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.0.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 7783424,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.0.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 7788544,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.0.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 7793664,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.0.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 7798784,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.1.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 7803904,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.1.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 7809024,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.1.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 7814144,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.1.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 7819264,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.1.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 7824384,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.1.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 7829504,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.2.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 7834624,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.2.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 7839744,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.2.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 7844864,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.2.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 7849984,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.2.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 7855104,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.2.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 7860224,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.3.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 7865344,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.3.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 7870464,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.3.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 7875584,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.3.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 7880704,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.3.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 7885824,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.3.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 7890944,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.4.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 7896064,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.4.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 7901184,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.4.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 7906304,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.4.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 7911424,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.4.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 7916544,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.4.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 7921664,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.5.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 7926784,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.5.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 7931904,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.5.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 7937024,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.5.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 7942144,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.5.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 7947264,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.5.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 7952384,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.6.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 7957504,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.6.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 7962624,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.6.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 7967744,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.6.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 7972864,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.6.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 7977984,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.6.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 7983104,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.7.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 7988224,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.7.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 7993344,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.7.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 7998464,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.7.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8003584,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.7.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8008704,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.7.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8013824,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.8.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8018944,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.8.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8024064,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.8.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8029184,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.8.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8034304,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.8.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8039424,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.8.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8044544,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.9.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8049664,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.9.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8054784,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.9.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8059904,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.9.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8065024,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.9.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8070144,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.9.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8075264,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.10.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8080384,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.10.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8085504,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.10.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8090624,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.10.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8095744,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.10.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8100864,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.10.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8105984,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.11.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8111104,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.11.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8116224,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.11.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8121344,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.11.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8126464,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.11.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8131584,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.11.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8136704,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.12.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8141824,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.12.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8146944,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.12.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8152064,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.12.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8157184,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.12.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8162304,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.12.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8167424,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.13.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8172544,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.13.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8177664,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.13.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8182784,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.13.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8187904,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.13.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8193024,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.13.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8198144,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.14.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8203264,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.14.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8208384,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.14.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8213504,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.14.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8218624,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.14.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8223744,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.14.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8228864,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.15.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8233984,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.15.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8239104,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.15.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8244224,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.15.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8249344,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.15.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8254464,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.15.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8259584,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.16.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8264704,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.16.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8269824,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.16.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8274944,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.16.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8280064,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.16.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8285184,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.16.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8290304,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.17.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8295424,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.17.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8300544,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.17.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8305664,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.17.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8310784,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.17.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8315904,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.17.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8321024,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.18.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8326144,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.18.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8331264,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.18.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8336384,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.18.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8341504,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.18.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8346624,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.18.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8351744,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.19.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8356864,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.19.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8361984,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.19.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8367104,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.19.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8372224,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.19.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8377344,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.19.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8382464,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.20.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8387584,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.20.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8392704,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.20.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8397824,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.20.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8402944,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.20.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8408064,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.20.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8413184,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.21.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8418304,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.21.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8423424,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.21.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8428544,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.21.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8433664,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.21.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8438784,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.21.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8443904,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.22.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8449024,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.22.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8454144,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.22.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8459264,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.22.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8464384,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.22.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8469504,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.22.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8474624,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.23.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8479744,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.23.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8484864,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.23.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8489984,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.23.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8495104,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.23.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8500224,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.23.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8505344,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.24.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8510464,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.24.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8515584,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.24.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8520704,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.24.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8525824,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.24.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8530944,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.24.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8536064,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.25.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8541184,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.25.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8546304,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.25.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8551424,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.25.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8556544,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.25.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8561664,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.25.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8566784,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.26.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8571904,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.26.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8577024,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.26.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8582144,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.26.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8587264,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.26.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8592384,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.26.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8597504,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.27.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8602624,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.27.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8607744,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.27.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8612864,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.27.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8617984,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.27.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8623104,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.27.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8628224,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.28.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8633344,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.28.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8638464,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.28.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8643584,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.28.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8648704,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.28.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8653824,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.28.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8658944,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.29.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8664064,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.29.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8669184,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.29.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8674304,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.29.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8679424,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.29.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8684544,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.29.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8689664,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.30.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8694784,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.30.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8699904,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.30.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8705024,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.30.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8710144,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.30.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8715264,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.30.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8720384,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.31.norm1.weight",
+   "file": "params_fp32.bin",
+   "offset": 8725504,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.31.norm1.bias",
+   "file": "params_fp32.bin",
+   "offset": 8730624,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.31.ls1.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8735744,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.31.norm2.weight",
+   "file": "params_fp32.bin",
+   "offset": 8740864,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.31.norm2.bias",
+   "file": "params_fp32.bin",
+   "offset": 8745984,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "blocks.31.ls2.gamma",
+   "file": "params_fp32.bin",
+   "offset": 8751104,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "norm.weight",
+   "file": "params_fp32.bin",
+   "offset": 8756224,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  },
+  {
+   "name": "norm.bias",
+   "file": "params_fp32.bin",
+   "offset": 8761344,
+   "nbytes": 5120,
+   "dtype": "float32",
+   "shape": [
+    1280
+   ]
+  }
+ ]
+}
