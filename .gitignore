@@ -4,5 +4,5 @@ __pycache__/
 .cache/
 upload_to_github.ps1
 upload_to_github.bat
-# Virchow2 base model folder left out on purpose (download from Hugging Face: paige-ai/Virchow2)
-virchow2/
+virchow2/model.safetensors
+virchow2/.cache/
