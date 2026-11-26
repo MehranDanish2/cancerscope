@@ -1,0 +1,8 @@
+torch
+timm
+safetensors
+numpy
+scipy
+scikit-learn
+matplotlib
+pillow
